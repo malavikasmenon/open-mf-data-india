@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:44:18.214413+00:00",
+  "generated_at": "2026-11-29T14:45:50.613797+00:00",
   "tables": [
     {
       "name": "aum",
@@ -71,7 +71,7 @@
         "scheme_code",
         "nav_date"
       ],
-      "row_count": 22050549,
+      "row_count": 22050682,
       "columns": [
         {
           "name": "scheme_code",
@@ -142,7 +142,7 @@
         "nav/year=2007/history.parquet",
         "nav/year=2006/history.parquet"
       ],
-      "bytes": 158168898,
+      "bytes": 158170862,
       "source": {
         "name": "mfapi",
         "url": "https://api.mfapi.in",
@@ -277,7 +277,7 @@
         "nsdl_scheme_code",
         "ter_date"
       ],
-      "row_count": 226339,
+      "row_count": 226515,
       "columns": [
         {
           "name": "nsdl_scheme_code",
@@ -434,7 +434,7 @@
         "ter/year=2026/month=09/history.parquet",
         "ter/year=2026/month=08/history.parquet"
       ],
-      "bytes": 3621806,
+      "bytes": 3628526,
       "source": {
         "name": "AMFI",
         "url": "https://www.amfiindia.com/ter-of-mf-schemes",
