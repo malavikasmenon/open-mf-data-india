@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:14:35.791533+00:00",
+  "generated_at": "2026-12-02T00:05:53.252729+00:00",
   "tables": [
     {
       "name": "aum",
@@ -71,7 +71,7 @@
         "scheme_code",
         "nav_date"
       ],
-      "row_count": 22050682,
+      "row_count": 22059016,
       "columns": [
         {
           "name": "scheme_code",
@@ -97,20 +97,8 @@
         }
       ],
       "files": [
-        "nav/year=2026/month=11/2026-11-29.parquet",
-        "nav/year=2026/month=11/2026-11-26.parquet",
-        "nav/year=2026/month=11/2026-11-25.parquet",
-        "nav/year=2026/month=11/2026-11-18.parquet",
-        "nav/year=2026/month=11/2026-11-17.parquet",
-        "nav/year=2026/month=11/2026-11-16.parquet",
-        "nav/year=2026/month=11/2026-11-15.parquet",
-        "nav/year=2026/month=11/2026-11-11.parquet",
-        "nav/year=2026/month=11/2026-11-10.parquet",
-        "nav/year=2026/month=11/2026-11-08.parquet",
-        "nav/year=2026/month=11/2026-11-04.parquet",
-        "nav/year=2026/month=11/2026-11-03.parquet",
-        "nav/year=2026/month=11/2026-11-02.parquet",
-        "nav/year=2026/month=11/2026-11-01.parquet",
+        "nav/year=2026/month=12/2026-12-01.parquet",
+        "nav/year=2026/month=11/history.parquet",
         "nav/year=2026/month=10/history.parquet",
         "nav/year=2026/month=09/history.parquet",
         "nav/year=2026/month=08/history.parquet",
@@ -142,7 +130,7 @@
         "nav/year=2007/history.parquet",
         "nav/year=2006/history.parquet"
       ],
-      "bytes": 158170862,
+      "bytes": 157913314,
       "source": {
         "name": "mfapi",
         "url": "https://api.mfapi.in",
@@ -182,7 +170,7 @@
       "primary_key": [
         "scheme_code"
       ],
-      "row_count": 14486,
+      "row_count": 14490,
       "columns": [
         {
           "name": "scheme_code",
@@ -260,7 +248,7 @@
       "files": [
         "schemes/schemes.parquet"
       ],
-      "bytes": 313744,
+      "bytes": 314081,
       "source": {
         "name": "AMFI",
         "url": "https://www.amfiindia.com/spages/NAVAll.txt"
@@ -277,7 +265,7 @@
         "nsdl_scheme_code",
         "ter_date"
       ],
-      "row_count": 226515,
+      "row_count": 227221,
       "columns": [
         {
           "name": "nsdl_scheme_code",
@@ -401,40 +389,13 @@
         }
       ],
       "files": [
-        "ter/year=2026/month=11/2026-11-29.parquet",
-        "ter/year=2026/month=11/2026-11-28.parquet",
-        "ter/year=2026/month=11/2026-11-27.parquet",
-        "ter/year=2026/month=11/2026-11-26.parquet",
-        "ter/year=2026/month=11/2026-11-25.parquet",
-        "ter/year=2026/month=11/2026-11-24.parquet",
-        "ter/year=2026/month=11/2026-11-23.parquet",
-        "ter/year=2026/month=11/2026-11-22.parquet",
-        "ter/year=2026/month=11/2026-11-21.parquet",
-        "ter/year=2026/month=11/2026-11-20.parquet",
-        "ter/year=2026/month=11/2026-11-19.parquet",
-        "ter/year=2026/month=11/2026-11-18.parquet",
-        "ter/year=2026/month=11/2026-11-17.parquet",
-        "ter/year=2026/month=11/2026-11-16.parquet",
-        "ter/year=2026/month=11/2026-11-15.parquet",
-        "ter/year=2026/month=11/2026-11-14.parquet",
-        "ter/year=2026/month=11/2026-11-13.parquet",
-        "ter/year=2026/month=11/2026-11-12.parquet",
-        "ter/year=2026/month=11/2026-11-11.parquet",
-        "ter/year=2026/month=11/2026-11-10.parquet",
-        "ter/year=2026/month=11/2026-11-09.parquet",
-        "ter/year=2026/month=11/2026-11-08.parquet",
-        "ter/year=2026/month=11/2026-11-07.parquet",
-        "ter/year=2026/month=11/2026-11-06.parquet",
-        "ter/year=2026/month=11/2026-11-05.parquet",
-        "ter/year=2026/month=11/2026-11-04.parquet",
-        "ter/year=2026/month=11/2026-11-03.parquet",
-        "ter/year=2026/month=11/2026-11-02.parquet",
-        "ter/year=2026/month=11/2026-11-01.parquet",
+        "ter/year=2026/month=12/2026-12-01.parquet",
+        "ter/year=2026/month=11/history.parquet",
         "ter/year=2026/month=10/history.parquet",
         "ter/year=2026/month=09/history.parquet",
         "ter/year=2026/month=08/history.parquet"
       ],
-      "bytes": 3628526,
+      "bytes": 1482924,
       "source": {
         "name": "AMFI",
         "url": "https://www.amfiindia.com/ter-of-mf-schemes",
