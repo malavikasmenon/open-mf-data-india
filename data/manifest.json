@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:05:53.252729+00:00",
+  "generated_at": "2026-12-03T05:24:37.128491+00:00",
   "tables": [
     {
       "name": "aum",
@@ -71,7 +71,7 @@
         "scheme_code",
         "nav_date"
       ],
-      "row_count": 22059016,
+      "row_count": 22067338,
       "columns": [
         {
           "name": "scheme_code",
@@ -97,6 +97,7 @@
         }
       ],
       "files": [
+        "nav/year=2026/month=12/2026-12-02.parquet",
         "nav/year=2026/month=12/2026-12-01.parquet",
         "nav/year=2026/month=11/history.parquet",
         "nav/year=2026/month=10/history.parquet",
@@ -130,7 +131,7 @@
         "nav/year=2007/history.parquet",
         "nav/year=2006/history.parquet"
       ],
-      "bytes": 157913314,
+      "bytes": 158020650,
       "source": {
         "name": "mfapi",
         "url": "https://api.mfapi.in",
@@ -265,7 +266,7 @@
         "nsdl_scheme_code",
         "ter_date"
       ],
-      "row_count": 227221,
+      "row_count": 229357,
       "columns": [
         {
           "name": "nsdl_scheme_code",
@@ -389,13 +390,14 @@
         }
       ],
       "files": [
+        "ter/year=2026/month=12/2026-12-02.parquet",
         "ter/year=2026/month=12/2026-12-01.parquet",
         "ter/year=2026/month=11/history.parquet",
         "ter/year=2026/month=10/history.parquet",
         "ter/year=2026/month=09/history.parquet",
         "ter/year=2026/month=08/history.parquet"
       ],
-      "bytes": 1482924,
+      "bytes": 1573285,
       "source": {
         "name": "AMFI",
         "url": "https://www.amfiindia.com/ter-of-mf-schemes",
