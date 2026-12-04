@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:24:37.128491+00:00",
+  "generated_at": "2026-12-04T06:12:42.834104+00:00",
   "tables": [
     {
       "name": "aum",
@@ -71,7 +71,7 @@
         "scheme_code",
         "nav_date"
       ],
-      "row_count": 22067338,
+      "row_count": 22075662,
       "columns": [
         {
           "name": "scheme_code",
@@ -97,6 +97,7 @@
         }
       ],
       "files": [
+        "nav/year=2026/month=12/2026-12-03.parquet",
         "nav/year=2026/month=12/2026-12-02.parquet",
         "nav/year=2026/month=12/2026-12-01.parquet",
         "nav/year=2026/month=11/history.parquet",
@@ -131,7 +132,7 @@
         "nav/year=2007/history.parquet",
         "nav/year=2006/history.parquet"
       ],
-      "bytes": 158020650,
+      "bytes": 158127997,
       "source": {
         "name": "mfapi",
         "url": "https://api.mfapi.in",
@@ -171,7 +172,7 @@
       "primary_key": [
         "scheme_code"
       ],
-      "row_count": 14490,
+      "row_count": 14492,
       "columns": [
         {
           "name": "scheme_code",
@@ -249,7 +250,7 @@
       "files": [
         "schemes/schemes.parquet"
       ],
-      "bytes": 314081,
+      "bytes": 313947,
       "source": {
         "name": "AMFI",
         "url": "https://www.amfiindia.com/spages/NAVAll.txt"
@@ -266,7 +267,7 @@
         "nsdl_scheme_code",
         "ter_date"
       ],
-      "row_count": 229357,
+      "row_count": 231258,
       "columns": [
         {
           "name": "nsdl_scheme_code",
@@ -390,6 +391,7 @@
         }
       ],
       "files": [
+        "ter/year=2026/month=12/2026-12-03.parquet",
         "ter/year=2026/month=12/2026-12-02.parquet",
         "ter/year=2026/month=12/2026-12-01.parquet",
         "ter/year=2026/month=11/history.parquet",
@@ -397,7 +399,7 @@
         "ter/year=2026/month=09/history.parquet",
         "ter/year=2026/month=08/history.parquet"
       ],
-      "bytes": 1573285,
+      "bytes": 1654265,
       "source": {
         "name": "AMFI",
         "url": "https://www.amfiindia.com/ter-of-mf-schemes",
